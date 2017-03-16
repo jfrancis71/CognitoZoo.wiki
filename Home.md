@@ -6,7 +6,7 @@ Alex net example:
 
 ![output](https://github.com/jfrancis71/CognitoZoo/blob/master/doc/images/IMG_3588.jpg)
 
-CNImageIdentify[bus]
+CZImageIdentify[bus]
 
 "trolleybus, trolley coach, trackless trolley"
 
