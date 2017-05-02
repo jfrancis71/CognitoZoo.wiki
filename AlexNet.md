@@ -1,6 +1,9 @@
 Reference:
+
 ImageNet Classification with Deep Convolutional Neural Networks,
+
 Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton, 2012
+
 (https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)
 
 The CongitoZoo AlexNet.m package implements the above network.
