@@ -1,17 +1,8 @@
 Welcome to the CognitoZoo wiki!
 
-Alex net example:
 
-    bus = Import["/Users/julian/Google Drive/Personal/Pictures/Vision \Experiments/IMG_3588.JPG"]
+* [AlexNet](https://github.com/jfrancis71/CognitoZoo/wiki/AlexNet)
 
-![output](https://github.com/jfrancis71/CognitoZoo/blob/master/doc/images/IMG_3588.jpg)
+* [Face Detection](https://github.com/jfrancis71/CognitoZoo/wiki/FaceDetection)
 
-CZImageIdentify[bus]
-
-"trolleybus, trolley coach, trackless trolley"
-
-Yolo example:
-
-    HighlightImage[img, CZDisplayObject /@ CZDetectObjects[img]]
-
-![output](https://github.com/jfrancis71/CognitoZoo/blob/master/doc/images/yolo.jpg)
+* [Yolo](https://github.com/jfrancis71/CognitoZoo/wiki/Yolo)
