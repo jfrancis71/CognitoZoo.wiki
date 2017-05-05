@@ -9,6 +9,11 @@ The CZDetectObjects function implements the Yolo object detector, specifically i
 tinyYolo recognises the following object classes:
 "aeroplane","bicycle","bird","boat","bottle","bus","car","cat","chair","cow","diningtable","dog","horse","motorbike","person","pottedplant","sheep","sofa","train","tvmonitor"
 
+    HighlightImage[img, CZDisplayObject /@ CZDetectObjects[img]]
+
+![output](https://github.com/jfrancis71/CognitoZoo/blob/master/doc/images/dogonbeach.jpg)
+
+
 Reference:
 
 The following tensorflow code was used as a reference implementation:
