@@ -4,7 +4,7 @@ Yolo example:
 
 ![output](https://github.com/jfrancis71/CognitoZoo/blob/master/doc/images/yolo.jpg)
 
-The CZDetectObjects implements the Yolo object detector, specifically it is the tiny Yolo network.
+The CZDetectObjects function implements the Yolo object detector, specifically it is the tiny Yolo network.
 
 tinyYolo recognises the following object classes:
 "aeroplane","bicycle","bird","boat","bottle","bus","car","cat","chair","cow","diningtable","dog","horse","motorbike","person","pottedplant","sheep","sofa","train","tvmonitor"
