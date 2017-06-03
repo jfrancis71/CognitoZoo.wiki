@@ -23,14 +23,17 @@ You should alter this to the location where you pulled the repository. If this i
 Each of the 3 models implemented needs a weight file to initialise the neural network:
 
    AlexNet:
+
       class_names.json from https://drive.google.com/open?id=0Bzhe0pgVZtNUc2RVVVFNSVF0NW8
       alexnet.hdf from https://drive.google.com/open?id=0Bzhe0pgVZtNUNm1OdFFWWS1mb2c
 
    FaceDetection:
+
       You don't need to do anything. The weight files for this are small and are downloaded directly on running
       the package straight from my google sites website.
 
    Yolo:
+
        tiny-yolo-voc.weights from 
           https://pjreddie.com/media/files/tiny-yolo-voc.weights (correct as of 27 Nov 2016)
           or alternatively:
