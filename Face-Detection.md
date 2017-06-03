@@ -1,5 +1,6 @@
 Face Detection
 
+    <<CZFaceDetection.m
     me = Import["/Users/julian/Google Drive/Personal/Pictures/Julian - New Heaven Dive Shop Feb 2010/IMG_2918.jpg"];
 
     HighlightImage[me, Rectangle @@@ CZDetectFaces[me]]
