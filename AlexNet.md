@@ -9,7 +9,8 @@ Alex net example:
 
 ![output](https://github.com/jfrancis71/CognitoZoo/blob/master/doc/images/IMG_3588.jpg)
 
-CZImageIdentify[bus]
+    <<CZAlexNet.m
+    CZImageIdentify[bus]
 
 "trolleybus, trolley coach, trackless trolley"
 
