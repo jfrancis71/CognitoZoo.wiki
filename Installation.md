@@ -4,7 +4,7 @@
 
 ###2. Setup Mathematica so it knows where to find the CognitoZoo files:
 
- - Mathematica needs to know where to find the CognitoNet code.
+ - Mathematica needs to know where to find the CognitoZoo code.
  - CognitoZoo needs to know where to find the neural net weight files.
 
    On my Windows 7.0 system I altered the file: "C:\\Users\\Julian\\AppData\\Roaming\\Mathematica\\Kernel\\init.m"
@@ -24,19 +24,20 @@ Each of the 3 models implemented needs a weight file to initialise the neural ne
 
    AlexNet:
 
-      class_names.json from https://drive.google.com/open?id=0Bzhe0pgVZtNUc2RVVVFNSVF0NW8
-      alexnet.hdf from https://drive.google.com/open?id=0Bzhe0pgVZtNUNm1OdFFWWS1mb2c
+class_names.json from https://drive.google.com/open?id=0Bzhe0pgVZtNUc2RVVVFNSVF0NW8
+
+alexnet.hdf from https://drive.google.com/open?id=0Bzhe0pgVZtNUNm1OdFFWWS1mb2c
 
    FaceDetection:
 
-      You don't need to do anything. The weight files for this are small and are downloaded directly on running
-      the package straight from my google sites website.
+You don't need to do anything. The weight files for this are small and are downloaded directly on running
+the package straight from my google sites website.
 
    Yolo:
 
-       tiny-yolo-voc.weights from 
-          https://pjreddie.com/media/files/tiny-yolo-voc.weights (correct as of 27 Nov 2016)
-          or alternatively:
-          https://drive.google.com/file/d/0Bzhe0pgVZtNUWk9TOUdOTVJxMlk/view?usp=sharing
+tiny-yolo-voc.weights from 
+https://pjreddie.com/media/files/tiny-yolo-voc.weights (correct as of 27 Nov 2016)
+or alternatively:
+https://drive.google.com/file/d/0Bzhe0pgVZtNUWk9TOUdOTVJxMlk/view?usp=sharing
 
 These weight files should be saved into a folder searched by $PATH, e.g. your home directory.
