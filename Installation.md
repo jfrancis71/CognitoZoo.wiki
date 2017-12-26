@@ -22,22 +22,8 @@ You should alter this to the location where you pulled the repository. If this i
 
 Each of the 3 models implemented needs a weight file to initialise the neural network:
 
-   AlexNet:
+These models can be found in the following folder:
+https://drive.google.com/drive/folders/0Bzhe0pgVZtNUVGJJak1GWDQ3S1U?usp=sharing
 
-class_names.json from https://drive.google.com/open?id=0Bzhe0pgVZtNUc2RVVVFNSVF0NW8
-
-alexnet.hdf from https://drive.google.com/open?id=0Bzhe0pgVZtNUNm1OdFFWWS1mb2c
-
-   FaceDetection:
-
-You don't need to do anything. The weight files for this are small and are downloaded directly on running
-the package straight from my google sites website.
-
-   Yolo:
-
-tiny-yolo-voc.weights from 
-https://pjreddie.com/media/files/tiny-yolo-voc.weights (correct as of 27 Nov 2016)
-or alternatively:
-https://drive.google.com/file/d/0Bzhe0pgVZtNUWk9TOUdOTVJxMlk/view?usp=sharing
-
-These weight files should be saved into a folder searched by $PATH, e.g. your home directory.
+These weight files should be saved into a subfolder named "CZModels" searched by $PATH, e.g. your home directory, so
+for me: "c:\users\julian\CZModels"
