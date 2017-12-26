@@ -1,5 +1,5 @@
 * [Home](https://github.com/jfrancis71/CognitoZoo/wiki)
 * [Installation](https://github.com/jfrancis71/CognitoZoo/wiki/Installation)
 * [AlexNet](https://github.com/jfrancis71/CognitoZoo/wiki/AlexNet)
-* [FaceDetection](https://github.com/jfrancis71/CognitoZoo/wiki/FaceDetection)
+* [FaceDetection](https://github.com/jfrancis71/CognitoZoo/wiki/Face%20Detection)
 * [Yolo](https://github.com/jfrancis71/CognitoZoo/wiki/Yolo)
