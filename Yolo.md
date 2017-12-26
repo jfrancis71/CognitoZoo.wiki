@@ -16,12 +16,8 @@ tinyYolo recognises the following object classes:
 
 
 Reference:
-
-The following tensorflow code was used as a reference implementation:
-Jinyoung Choi
-https://github.com/gliese581gg/YOLO_tensorflow
       
-That model was originally from Darknet, Joseph Redmon:
+Model was originally from Darknet, Joseph Redmon:
 https://pjreddie.com/darknet/yolo/
 
 Citation:
