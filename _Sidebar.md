@@ -3,3 +3,4 @@
 * [AlexNet](https://github.com/jfrancis71/CognitoZoo/wiki/AlexNet)
 * [FaceDetection](https://github.com/jfrancis71/CognitoZoo/wiki/Face%20Detection)
 * [Yolo](https://github.com/jfrancis71/CognitoZoo/wiki/Yolo)
+* [SSDVGG300](https://github.com/jfrancis71/CognitoZoo/wiki/SSDVGG300)
