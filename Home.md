@@ -1,6 +1,6 @@
 Welcome to the CognitoZoo wiki!
 
-We have 3 Mathematica models currently implemented. They use the new Mathematica Machine learning functionality implemented in version 11.
+We have 4 Mathematica models currently implemented. They use the new Mathematica Machine learning functionality implemented in version 11.
 
 These models have been implemented in other languages, but are ported to the Mathematica platform for the benefit of Mathematica users.
 
