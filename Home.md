@@ -9,3 +9,6 @@ These models have been implemented in other languages, but are ported to the Mat
 * [Face Detection](https://github.com/jfrancis71/CognitoZoo/wiki/Face%20Detection)
 
 * [Yolo](https://github.com/jfrancis71/CognitoZoo/wiki/Yolo)
+
+
+* [SSDVGG300](https://github.com/jfrancis71/CognitoZoo/wiki/SSDVGG300)
