@@ -15,6 +15,8 @@ tinyYolo recognises the following object classes:
 ![output](https://github.com/jfrancis71/CognitoZoo/blob/master/doc/images/dogonbeach.jpg)
 
 
+Youtube video demo: (https://www.youtube.com/watch?v=ioM0YPg0yUo)
+
 Reference:
       
 Model was originally from Darknet, Joseph Redmon:
