@@ -10,6 +10,7 @@ The CZDetectObjects function implements the SSDVGG300 object detector.
 The detector recognises the following object classes:
 "aeroplane","bicycle","bird","boat","bottle","bus","car","cat","chair","cow","diningtable","dog","horse","motorbike","person","pottedplant","sheep","sofa","train","tvmonitor"
 
+YouTube link to movie demo: (https://www.youtube.com/watch?v=3HXC7qOldp8)
 
 Reference:
       
