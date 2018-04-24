@@ -3,7 +3,7 @@ Face Detection
     <<CZFaceDetection.m
     me = Import["/Users/julian/Google Drive/Personal/Pictures/Julian - New Heaven Dive Shop Feb 2010/IMG_2918.jpg"];
 
-    HighlightImage[me, Rectangle @@@ CZDetectFaces[me]]
+    HighlightImage[me, CZDetectFaces[me]]
 
 ![output](https://github.com/jfrancis71/CognitoZoo/blob/master/doc/images/me.jpg)
 
