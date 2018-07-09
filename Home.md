@@ -4,8 +4,6 @@ We have 4 Mathematica models currently implemented. They use the new Mathematica
 
 These models have been implemented in other languages, but are ported to the Mathematica platform for the benefit of Mathematica users.
 
-* [AlexNet](https://github.com/jfrancis71/CognitoZoo/wiki/AlexNet)
-
 * [Face Detection](https://github.com/jfrancis71/CognitoZoo/wiki/Face%20Detection)
 
 * [Yolo](https://github.com/jfrancis71/CognitoZoo/wiki/Yolo)
