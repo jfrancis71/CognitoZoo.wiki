@@ -7,9 +7,7 @@ Face Detection
 
 ![output](https://github.com/jfrancis71/CognitoZoo/blob/master/doc/images/me.jpg)
 
-The face detector design came from a previous project CognitoNet (now retired).
-
-In the original CognitoNet project, the face database used for training came from the FaceScrub dataset.
+This is using the CZVisiNetVGAFaceScrubv2 neural net. It is a custom net, but draws on ideas from SSD and Yolo.
 
 Reference:
 
