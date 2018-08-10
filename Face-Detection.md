@@ -1,9 +1,9 @@
 Face Detection
 
-    <<CZFaceDetection.m
+    <<CZVisiNet.m
     me = Import["/Users/julian/Google Drive/Personal/Pictures/Julian - New Heaven Dive Shop Feb 2010/IMG_2918.jpg"];
 
-    HighlightImage[me, CZDetectFaces[me]]
+    CZHighlightFaces[me, GenderDetection->True]
 
 ![output](https://github.com/jfrancis71/CognitoZoo/blob/master/doc/images/me.jpg)
 
