@@ -14,7 +14,7 @@ YouTube link to movie demo: (https://www.youtube.com/watch?v=3HXC7qOldp8)
 
 Reference:
       
-Used the following TensorFlow reference model: Paul Balanca (https://github.com/balancap/SSD-Tensorflow)
+Used the following TensorFlow reference model: Changan Wang (https://github.com/HiKapok/SSD.TensorFlow)
 
 Citation:
 
