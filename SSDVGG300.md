@@ -1,4 +1,4 @@
-Yolo example:
+SSD example:
 
     <<CZSSD.m
     CZHighlightObjects[img]
