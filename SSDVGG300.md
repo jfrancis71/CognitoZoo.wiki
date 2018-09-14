@@ -17,7 +17,7 @@ Reference:
 Used the following TensorFlow reference model: Changan Wang (https://github.com/HiKapok/SSD.TensorFlow)
 
 The neural network weights are derived from the above implementation and are copyright of the respective owner:
-https://github.com/HiKapok/SSD.TensorFlow/LICENSE
+https://github.com/HiKapok/SSD.TensorFlow/blob/master/LICENSE
 
 Citation:
 
