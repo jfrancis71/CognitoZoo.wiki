@@ -16,6 +16,9 @@ Reference:
       
 Used the following TensorFlow reference model: Changan Wang (https://github.com/HiKapok/SSD.TensorFlow)
 
+The neural network weights are derived from the above implementation and are copyright of the respective owner:
+https://github.com/HiKapok/SSD.TensorFlow/LICENCE
+
 Citation:
 
 SSD VGG 300 is based on the following paper:
