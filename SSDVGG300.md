@@ -14,10 +14,10 @@ YouTube link to movie demo: (https://www.youtube.com/watch?v=3HXC7qOldp8)
 
 Reference:
       
-Used the following TensorFlow reference model: Changan Wang (https://github.com/HiKapok/SSD.TensorFlow)
+Used the following CAFFE reference model: Wei Liu (https://github.com/weiliu89/caffe/tree/ssd)
 
 The neural network weights are derived from the above implementation and are copyright of the respective owner:
-https://github.com/HiKapok/SSD.TensorFlow/blob/master/LICENSE
+https://github.com/weiliu89/caffe/blob/ssd/LICENSE
 
 Citation:
 
