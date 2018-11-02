@@ -3,3 +3,4 @@
 * [FaceDetection](https://github.com/jfrancis71/CognitoZoo/wiki/Face%20Detection)
 * [Yolo](https://github.com/jfrancis71/CognitoZoo/wiki/Yolo)
 * [SSDVGG300](https://github.com/jfrancis71/CognitoZoo/wiki/SSDVGG300)
+* [Model Comparison](https://github.com/jfrancis71/CognitoZoo/wiki/Model%20Comparison)
