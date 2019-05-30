@@ -1,7 +1,7 @@
 SSD example:
 
-    <<CZSSD.m
-    CZHighlightObjects[img]
+    <<CZDetectObjects.m
+    CZHighlightObjects[img, Method->"SSDVGG300Pascal"]
 
 ![output](https://github.com/jfrancis71/CognitoZoo/blob/master/doc/images/ssd.jpg)
 
