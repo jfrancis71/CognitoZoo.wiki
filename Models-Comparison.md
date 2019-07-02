@@ -11,6 +11,9 @@ COCO
 
 |Model|COCO Performance|Speed (ms)|
 | --- | --- | --- |
+|MobileNet|22|300|
 |SSDVGG512COCO|28.8|4300|
+|RetinaNet|37.8|17000|
 
+Timings are approximate only and were on a MacBook Air, CPU.
 
