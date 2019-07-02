@@ -20,4 +20,6 @@ CZHighlightObjects[ image ]      ( to display annotated image )
 or
 CZDetectObjects[ image ]
 
+or CZDetectObjects[ image, Method->"RetinaNet" ]
+
 Use the Method option to select model to use (MobileNet is the default)
