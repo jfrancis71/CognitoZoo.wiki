@@ -1,5 +1,0 @@
-* [Home](https://github.com/jfrancis71/CognitoZoo/wiki)
-* [Installation](https://github.com/jfrancis71/CognitoZoo/wiki/Installation)
-* [Yolo](https://github.com/jfrancis71/CognitoZoo/wiki/Yolo)
-* [SSDVGG300](https://github.com/jfrancis71/CognitoZoo/wiki/SSDVGG300)
-* [Models Comparison](https://github.com/jfrancis71/CognitoZoo/wiki/Models%20Comparison)
