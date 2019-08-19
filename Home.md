@@ -1,25 +1,25 @@
-Welcome to the CognitoZoo wiki!
+# Welcome to CognitoZoo
 
-We have 6 Mathematica models currently implemented. They use the new Mathematica Machine learning functionality implemented in version 12.
+CognitoZoo implements a number of popular object detection models, including TinyYolo, SSDMobileNet, SSDVGG300,
+and RetinaNet. The Single Shot Detector models are also in the Wolfram Neural Net repository (they were submitted by me and accepted into the repository). The other models are not yet at present.
 
-These models have been implemented in other languages, but are ported to the Mathematica platform for the benefit of Mathematica users.
+## Installation
 
-* [Yolo](https://github.com/jfrancis71/CognitoZoo/wiki/Yolo)
+From the command line: 
 
-We have a range of converted neural net models:
-"MobileNet", "SSDVGG512COCO", "RetinaNet", "SSDVGG300Pascal", "SSDVGG512Pascal"
+git clone https://github.com/jfrancis71/CognitoZoo.git
 
-The first 3 are COCO models, the last two are Pascal/VOC models.
+This should be run from a working directory where you intend to install CognitoZoo.
 
-Usage:
+## In Mathematica:
 
-<<CZDetectObjects.m
+Note on first use of running CZDetectObjects.m it will pull all the neural models from my Wolfram repository. This may take a few minutes (depending on your internet connection speed). These models are then cached on your local machine.
+The SetDirectory command below should be set to where you installed CognitoZoo.
 
-CZHighlightObjects[ image ]      ( to display annotated image )
+![output](https://github.com/jfrancis71/CognitoZoo/blob/master/doc/images/CognitoDemo.jpg)
 
-or
-CZDetectObjects[ image ]
+CZDetectObject and CZHighlightObjects supports AcceptanceThreshold and MaxOverlapFraction options.
 
-or CZDetectObjects[ image, Method->"RetinaNet" ]
+Note the top level Mathematica packages are intended for general public use. You are welcome to use any packages in the subfolders, but they may contain platform specific code (and may not be useful without modification).
 
-Use the Method option to select model to use (MobileNet is the default)
+[Licensing Information](https://github.com/jfrancis71/CognitoZoo/wiki/Credits)
