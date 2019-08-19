@@ -1,6 +1,6 @@
 The Mathematica code in this repository is subject to the following license: https://github.com/jfrancis71/CognitoZoo/License
 
-The weights within the neural net models used by CZDetectObject.m are the copyright of the respective owners.
+The weights within the neural net models used by CZDetectObjects.m are the copyright of the respective owners.
 
 Details as follows:
 
